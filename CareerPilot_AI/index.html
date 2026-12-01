@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AI Student Career Assistant - analyze resumes, explore internships, practice interviews and plan skills.">
+  <title>CareerPilot AI — Student Career Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">✦</span><span>career<span class="brand-light">pilot</span><small>AI CAREER COMPANION</small></span></a>
+      <div class="nav-label">WORKSPACE</div>
+      <nav>
+        <a class="nav-link active" href="#overview" data-section="overview"><span>⌂</span> Overview</a>
+        <a class="nav-link" href="#resume" data-section="resume"><span>▤</span> Resume Analyzer</a>
+        <a class="nav-link" href="#opportunities" data-section="opportunities"><span>⌕</span> Find Opportunities</a>
+        <a class="nav-link" href="#interview" data-section="interview"><span>◉</span> Interview Practice</a>
+        <a class="nav-link" href="#skills" data-section="skills"><span>⌁</span> Skill Roadmap</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="upgrade-card"><div class="sparkle">✧</div><b>Your next opportunity starts here.</b><p>Build skills. Improve your profile. Get career-ready.</p><a href="#skills">Explore roadmap <span>↗</span></a></div>
+        <div class="profile-mini"><div class="avatar">HG</div><div><b>Student Workspace</b><small>Free plan</small></div><span class="dots">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+        <div class="breadcrumb">Workspace <span>/</span> <b id="crumb">Overview</b></div>
+        <div class="top-actions"><span class="status"><i></i> All systems ready</span><button class="icon-btn" title="Notifications">♧</button><div class="avatar small">HG</div></div>
+      </header>
+
+      <section class="page-section" id="overview">
+        <div class="welcome-row">
+          <div><div class="eyebrow">SUNDAY, NOVEMBER 29, 2026 <span class="live-dot"></span></div><h1>Build a career that <span>moves you forward.</span></h1><p class="subhead">Your personal AI workspace for resumes, opportunities, interviews and skills.</p></div>
+          <div class="welcome-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="art-star">✦</div><div class="art-card">✧ <b>Career growth</b><small>One step at a time</small></div></div>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>PROFILE READINESS</span><span class="stat-icon purple">◈</span></div><strong id="readiness">72<span>%</span></strong><div class="progress"><i style="width:72%"></i></div><small><b>+8%</b> this month</small></article>
+          <article class="stat-card"><div class="stat-top"><span>SKILLS TRACKED</span><span class="stat-icon blue">⌁</span></div><strong id="skillCount">6</strong><div class="stat-foot"><span class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i></span><small>Keep learning</small></div></article>
+          <article class="stat-card"><div class="stat-top"><span>ROLE MATCHES</span><span class="stat-icon orange">✧</span></div><strong id="matchCount">12</strong><div class="stat-foot"><span class="positive">↗ 4 new</span><small>matches found</small></div></article>
+          <article class="stat-card"><div class="stat-top"><span>INTERVIEW STREAK</span><span class="stat-icon green">◷</span></div><strong>3<span> days</span></strong><div class="stat-foot"><span class="positive">Great consistency</span></div></article>
+        </div>
+
+        <div class="section-heading"><div><div class="eyebrow">YOUR WORKSPACE</div><h2>What would you like to work on?</h2></div><span class="muted">Choose a starting point</span></div>
+        <div class="action-grid">
+          <a class="action-card" href="#resume"><div class="action-icon violet">▤</div><div><h3>Analyze my resume</h3><p>Get an instant profile review and practical improvement tips.</p><span class="action-link">Analyze resume <b>→</b></span></div><span class="card-arrow">↗</span></a>
+          <a class="action-card" href="#opportunities"><div class="action-icon blue">⌕</div><div><h3>Discover opportunities</h3><p>Explore internships and entry-level roles that fit your goals.</p><span class="action-link">Explore roles <b>→</b></span></div><span class="card-arrow">↗</span></a>
+          <a class="action-card" href="#interview"><div class="action-icon orange">◉</div><div><h3>Practice interviews</h3><p>Prepare answers and build confidence for your next interview.</p><span class="action-link">Start practice <b>→</b></span></div><span class="card-arrow">↗</span></a>
+          <a class="action-card" href="#skills"><div class="action-icon green">⌁</div><div><h3>Plan my skill roadmap</h3><p>Identify skill gaps and follow a focused learning path.</p><span class="action-link">View roadmap <b>→</b></span></div><span class="card-arrow">↗</span></a>
+        </div>
+        <div class="bottom-grid">
+          <article class="panel"><div class="panel-head"><div><div class="eyebrow">RECOMMENDED</div><h3>Opportunities for you</h3></div><a href="#opportunities">View all ↗</a></div><div id="featuredJobs" class="job-list"></div></article>
+          <article class="panel focus-panel"><div class="eyebrow">YOUR NEXT MILESTONE</div><h3>Make your profile stand out</h3><p>Complete your resume review and add two project highlights to improve your profile readiness.</p><div class="milestone"><div class="milestone-icon">✦</div><div><b>Profile improvement plan</b><small>2 of 4 steps completed</small></div></div><div class="progress"><i style="width:50%"></i></div><a href="#resume" class="primary-link">Continue plan <span>→</span></a></article>
+        </div>
+      </section>
+
+      <section class="page-section hidden" id="resume">
+        <div class="page-title"><div class="eyebrow">PROFILE TOOLKIT / 01</div><h1>Resume <span>Analyzer</span></h1><p class="subhead">Get a structured review of your resume and discover ways to make it stronger.</p></div>
+        <div class="tool-layout">
+          <div class="panel tool-panel"><div class="panel-head"><div><h3>Upload your resume</h3><p>Choose a PDF or DOCX file to get started.</p></div><span class="step-pill">STEP 1</span></div>
+            <label class="upload-zone" for="resumeFile"><span class="upload-icon">↑</span><b>Drop your resume here</b><small>or click to browse · PDF / DOCX / TXT</small><input type="file" id="resumeFile" accept=".pdf,.doc,.docx,.txt"></label><div id="fileName" class="file-name">No file selected</div>
+            <div class="field-label">Target role</div><input class="text-input" id="targetRole" value="Frontend Developer" placeholder="e.g. Software Developer">
+            <button class="primary-btn full" id="analyzeBtn">Analyze resume <span>✦</span></button><p class="privacy-note">Demo mode: your file stays in this browser. This prototype does not upload it to a server.</p>
+            <div id="resumeResult" class="result-box hidden"></div>
+          </div>
+          <div class="panel tips-panel"><div class="eyebrow">WHAT WE CHECK</div><h3>A clearer picture of your profile.</h3><div class="check-row"><span>01</span><div><b>Content & clarity</b><small>Strong summaries, action verbs and readable language.</small></div></div><div class="check-row"><span>02</span><div><b>Skills alignment</b><small>How your listed skills align with your target role.</small></div></div><div class="check-row"><span>03</span><div><b>Project impact</b><small>Whether projects explain your contribution and results.</small></div></div><div class="check-row"><span>04</span><div><b>ATS-friendly structure</b><small>Simple formatting and useful section headings.</small></div></div></div>
+        </div>
+      </section>
+
+      <section class="page-section hidden" id="opportunities">
+        <div class="page-title"><div class="eyebrow">CAREER DISCOVERY / 02</div><h1>Find your next <span>opportunity.</span></h1><p class="subhead">Explore sample roles and filter them by your interests.</p></div>
+        <div class="filter-row"><div class="search-wrap">⌕ <input id="jobSearch" placeholder="Search role, skill or company..."></div><select id="typeFilter"><option value="all">All types</option><option>Internship</option><option>Full-time</option></select><select id="skillFilter"><option value="all">All skills</option><option>JavaScript</option><option>React</option><option>Java</option><option>Python</option><option>SQL</option></select></div>
+        <div class="results-line"><b id="jobResults">6 opportunities</b><span>Illustrative sample listings · Verify details before applying</span></div><div id="jobGrid" class="opportunity-grid"></div>
+      </section>
+
+      <section class="page-section hidden" id="interview">
+        <div class="page-title"><div class="eyebrow">PREPARE WITH CONFIDENCE / 03</div><h1>Interview <span>Practice</span></h1><p class="subhead">Pick a question, structure your thoughts and practice your response.</p></div>
+        <div class="interview-layout"><div class="panel question-panel"><div class="panel-head"><div><div class="eyebrow">PRACTICE QUESTION</div><h3 id="questionNumber">Question 01 of 05</h3></div><span class="step-pill">BEHAVIORAL</span></div><div class="question-text" id="questionText">Tell me about yourself and your interest in this role.</div><div class="hint"><b>✧ Answer framework</b><p>Try the Present → Past → Future structure. Keep your answer relevant and aim for 60–90 seconds.</p></div><textarea id="answerText" rows="6" placeholder="Write your answer here..."></textarea><div class="question-actions"><button class="secondary-btn" id="prevQuestion">← Previous</button><button class="primary-btn" id="nextQuestion">Next question →</button></div><div id="answerFeedback" class="feedback hidden"></div></div><div class="panel interview-side"><div class="eyebrow">QUICK TIPS</div><h3>Make every answer count.</h3><div class="tip-number"><b>01</b><span><strong>Be specific</strong><small>Use a real example instead of general claims.</small></span></div><div class="tip-number"><b>02</b><span><strong>Show your impact</strong><small>Explain what you did and what changed.</small></span></div><div class="tip-number"><b>03</b><span><strong>Stay structured</strong><small>Use STAR for experience-based questions.</small></span></div><button class="outline-btn full" id="reviewAnswer">Review my answer ✦</button><small class="disclaimer">Feedback is a local writing checklist, not an AI evaluation.</small></div></div>
+      </section>
+
+      <section class="page-section hidden" id="skills">
+        <div class="page-title"><div class="eyebrow">GROW WITH PURPOSE / 04</div><h1>Your skill <span>roadmap.</span></h1><p class="subhead">Track the skills that matter and turn your goals into manageable steps.</p></div>
+        <div class="roadmap-layout"><div class="panel roadmap-panel"><div class="panel-head"><div><div class="eyebrow">FRONTEND DEVELOPER PATH</div><h3>Recommended learning roadmap</h3></div><span class="step-pill">6 SKILLS</span></div><div id="skillList"></div></div><div class="panel progress-panel"><div class="eyebrow">YOUR PROGRESS</div><div class="progress-ring"><div><b id="progressPercent">33%</b><small>completed</small></div></div><h3 id="completedSkills">2 of 6 skills completed</h3><p>Mark a skill complete as you gain confidence through practice and projects.</p><button class="secondary-btn full" id="resetSkills">Reset progress</button></div></div>
+      </section>
+      <footer>© 2026 CareerPilot AI <span>Designed to help students take their next step.</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
