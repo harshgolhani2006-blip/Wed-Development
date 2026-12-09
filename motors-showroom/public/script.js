@@ -1183,4 +1183,3 @@ calculateEMI();
 loadVehicles();
 
 console.log("Motors Showroom JavaScript Loaded Successfully");
-
